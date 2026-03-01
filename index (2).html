@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Builder Pro</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f6f9;
+    }
+
+    .front {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: white;
+      width: 900px;
+      padding: 50px;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .content {
+      max-width: 500px;
+    }
+
+    .logo {
+      font-size: 38px;
+      color: #1f3c88;
+      margin-bottom: 15px;
+    }
+
+    .tagline {
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .startBtn {
+      padding: 12px 30px;
+      font-size: 16px;
+      background: #1f3c88;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .startBtn:hover {
+      background: #163172;
+    }
+
+    .image-box img {
+      width: 220px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="front">
+  <div>
+    <div class="container">
+
+      <div class="content">
+        <h1 class="logo">Resume Builder Pro</h1>
+        <p class="tagline">
+          Create modern, professional resumes in minutes and
+          stand out in your career journey.
+        </p>
+        <button class="startBtn" onclick="goToBuilder()">
+          Create Your Resume
+        </button>
+      </div>
+
+      <div class="image-box">
+        <!-- Replace image URL with your own image -->
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Resume Illustration">
+      </div>
+
+    </div>
+
+    <div class="footer">
+      © 2026 Resume Builder | Professional CV Creator
+    </div>
+  </div>
+</div>
+
+<script>
+  function goToBuilder() {
+    // Change to your resume builder page
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>
